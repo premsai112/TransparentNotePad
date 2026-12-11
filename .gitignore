@@ -1,0 +1,12 @@
+build/
+*.pbxuser
+*.xcuserdatad
+DerivedData/
+.DS_Store
+.swiftpm/
+.build/
+Pods/
+.env
+.idea/
+.vscode/
+*.swp
